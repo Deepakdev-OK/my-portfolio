@@ -1,0 +1,15 @@
+.narrow{max-width:420px;padding-top:80px}
+.admin{display:grid;grid-template-columns:200px 1fr;gap:30px;padding-top:30px}
+#tabs{display:grid;gap:6px;position:sticky;top:80px}
+#tabs button{text-align:left;padding:10px 14px;border:2px solid var(--ink);border-radius:14px;background:#fff;font:600 .95rem var(--body);cursor:pointer}
+#tabs button.on{background:var(--sun)}
+#editor{margin:20px 0;display:grid;gap:10px;background:#fff!important}
+#editor label{font-weight:700;font-size:.9rem}
+#editor img{max-width:160px;border-radius:12px;border:2px solid var(--ink)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.small{padding:6px 14px;font-size:.85rem;box-shadow:2px 2px 0 var(--ink)}
+.danger{background:var(--pink)}
+.draft{background:var(--soft)!important}
+#toast{position:fixed;bottom:20px;left:50%;translate:-50% 0;background:var(--ink);color:#fff;padding:12px 22px;border-radius:99px;z-index:50;opacity:0;pointer-events:none;transition:.3s}
+#toast.show{opacity:1}#toast.err{background:#c0264f}
+@media(max-width:760px){.admin{grid-template-columns:1fr}#tabs{position:static;grid-template-columns:1fr 1fr}}

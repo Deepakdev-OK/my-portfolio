@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEEPAK.DEV – BCA student, developer, AI explorer</title>
+<meta name="description" content="Deepak Dev OK – first-year BCA student exploring programming and Generative AI.">
+<link rel="icon" href="assets/images/avatar.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top">DEEPAK<b>.</b>DEV</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  <ul class="links" id="links">
+    <li><a href="#about">About</a></li><li><a href="#journey">Journey</a></li><li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#lab">AI Lab</a></li>
+    <li><a href="#play">Play</a></li><li><a href="#journal">Journal</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+</div></header>
+
+<main id="top">
+<section class="hero"><span class="blob b1"></span><span class="blob b2"></span>
+ <div class="wrap">
+  <div>
+   <span class="status"><i></i>Currently Learning &amp; Building</span>
+   <h1>Hey, I'm Deepak <span class="wave">👋</span></h1>
+   <p class="sub">BCA Student · Developer · AI Explorer</p>
+   <p class="lead" data-content="hero_text">I'm learning, experimenting, and building things with code. Currently exploring Generative AI, programming, and the technology shaping our future.</p>
+   <div class="btns"><a class="btn" href="#projects">Explore My Projects</a><a class="btn alt" href="#about">More About Me</a></div>
+  </div>
+  <div class="avatar" id="avatar"><img src="assets/images/avatar.svg" alt="Illustrated avatar of Deepak" width="360" height="360"></div>
+ </div>
+</section>
+
+<section id="about"><div class="wrap reveal">
+ <h2>About me</h2>
+ <p class="lead" data-content="about_intro">I'm a first-year BCA student interested in programming, Generative AI, and exploring technology. I enjoy learning new things, experimenting with ideas, and building projects.</p>
+ <div class="grid">
+  <div class="card"><h3>🎓 Who I am</h3><p data-content="about_who">Add your story in the admin dashboard.</p></div>
+  <div class="card"><h3>💻 Why programming</h3><p data-content="about_code">Add why you enjoy programming.</p></div>
+  <div class="card"><h3>🤖 Generative AI</h3><p data-content="about_ai">Add what excites you about Generative AI.</p></div>
+  <div class="card"><h3>📊 Technology Management</h3><p data-content="about_tm">Add your interest in Technology Management.</p></div>
+  <div class="card"><h3>🌱 Learning now</h3><p data-content="about_now">Add what you are learning right now.</p></div>
+  <div class="card"><h3>🔭 Exploring next</h3><p data-content="about_next">Add what you want to explore in future.</p></div>
+ </div>
+</div></section>
+
+<section id="journey"><div class="wrap reveal">
+ <h2>My Learning Journey</h2>
+ <div class="timeline"><div class="card"><h3>Jain University</h3><p>Kochi, Kakkanad<br>Bachelor of Computer Applications (BCA) · First Year</p></div></div>
+ <div class="chips" aria-label="Learning areas"><span class="chip">Python Programming</span><span class="chip">Database Management Systems</span><span class="chip">MySQL</span><span class="chip">Computer Fundamentals</span><span class="chip">Web Technologies</span><span class="chip">Programming Concepts</span><span class="chip">Generative AI</span></div>
+ <div class="grid" id="education"></div>
+</div></section>
+
+<section id="skills"><div class="wrap reveal">
+ <h2>Skills &amp; interests</h2>
+ <div class="grid" id="skillsGrid"></div>
+</div></section>
+
+<section id="projects"><div class="wrap reveal">
+ <h2>Projects</h2><p class="lead">Things I've built while learning. Click a card for the full story.</p>
+ <div class="grid" id="projectsGrid"></div>
+</div></section>
+
+<section id="achievements"><div class="wrap reveal">
+ <h2>Achievements &amp; Certificates</h2>
+ <div class="grid" id="achGrid"></div>
+</div></section>
+
+<section id="lab"><div class="wrap reveal">
+ <h2>AI Lab</h2><p class="lead">Experiments, tools and small ideas from my Generative AI explorations.</p>
+ <div class="grid" id="labGrid"></div>
+</div></section>
+
+<section id="play"><div class="wrap reveal">
+ <h2>Playground</h2><p class="lead">Optional break time. Beat me at Tic-Tac-Toe or match the pairs.</p>
+ <div class="games">
+  <div class="card"><h3>Tic-Tac-Toe</h3><div class="board" id="ttt"></div><p class="msg" id="tttMsg">Your turn (X)</p><button class="btn alt" id="tttReset">New game</button></div>
+  <div class="card"><h3>Memory Match</h3><div class="memboard" id="mem"></div><p class="msg" id="memMsg">Moves: 0</p><button class="btn alt" id="memReset">Shuffle</button></div>
+ </div>
+</div></section>
+
+<section id="journal"><div class="wrap reveal">
+ <h2>Learning Journal</h2><p class="lead">Notes on what I learn: Python, AI and project diaries.</p>
+ <div class="grid" id="postsGrid"></div>
+</div></section>
+
+<section id="contact"><div class="wrap reveal">
+ <h2>Say hello</h2>
+ <div class="social">
+  <a class="btn" href="mailto:deepakdevok2@gmail.com">Email me</a>
+  <a class="btn alt" href="https://github.com/Deepakdev-OK" target="_blank" rel="noopener">GitHub</a>
+  <a class="btn alt" href="https://www.linkedin.com/in/deepak-dev-ok-7a0405417/" target="_blank" rel="noopener">LinkedIn</a>
+ </div>
+ <form class="contact" id="contactForm">
+  <input name="name" placeholder="Your name" required aria-label="Your name">
+  <input name="email" type="email" placeholder="Your email" required aria-label="Your email">
+  <textarea name="message" rows="5" placeholder="Your message" required aria-label="Your message"></textarea>
+  <button class="btn" type="submit">Send message</button><p class="msg" id="formMsg" role="status"></p>
+ </form>
+</div></section>
+</main>
+<footer>© <span id="year"></span> Deepak Dev OK · Built with HTML, CSS &amp; JavaScript · <a href="admin/">Admin</a></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script><script src="js/utils.js"></script>
+<script src="js/supabase-client.js"></script>
+<script src="js/main.js"></script>
+<script src="js/games.js"></script>
+</body>
+</html>

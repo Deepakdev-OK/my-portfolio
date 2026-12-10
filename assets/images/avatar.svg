@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Illustrated avatar of Deepak">
+<circle cx="150" cy="150" r="140" fill="#FFC93C"/>
+<path d="M45 300c5-60 50-80 105-80s100 20 105 80z" fill="#1F2A5C"/>
+<path d="M120 222l30 34 30-34-12-14h-36z" fill="#C98E63"/>
+<circle cx="150" cy="262" r="4" fill="#fff"/>
+<rect x="132" y="190" width="36" height="34" rx="12" fill="#B87D54"/>
+<ellipse cx="150" cy="140" rx="58" ry="66" fill="#D49A6A"/>
+<ellipse cx="92" cy="146" rx="9" ry="14" fill="#C98E63"/><ellipse cx="208" cy="146" rx="9" ry="14" fill="#C98E63"/>
+<g fill="#16112B"><circle cx="100" cy="82" r="22"/><circle cx="128" cy="68" r="24"/><circle cx="160" cy="64" r="24"/><circle cx="190" cy="76" r="23"/><circle cx="208" cy="102" r="16"/><circle cx="90" cy="108" r="15"/><circle cx="120" cy="96" r="16"/><circle cx="150" cy="92" r="16"/><circle cx="182" cy="98" r="15"/></g>
+<g class="blink" style="transform-origin:150px 140px"><ellipse cx="127" cy="141" rx="6" ry="7" fill="#16112B"/><ellipse cx="173" cy="141" rx="6" ry="7" fill="#16112B"/><circle cx="129" cy="138" r="2" fill="#fff"/><circle cx="175" cy="138" r="2" fill="#fff"/></g>
+<path d="M115 126q12-8 24-2M161 124q12-6 24 2" stroke="#16112B" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M133 176q17 14 34 0" stroke="#7A3E2B" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M150 146v14" stroke="#B87D54" stroke-width="4" stroke-linecap="round"/>
+<rect x="104" y="236" width="92" height="56" rx="6" fill="#6C4DF6" transform="rotate(-4 150 264)"/>
+<text x="150" y="272" font-size="22" text-anchor="middle" fill="#fff" font-family="monospace" transform="rotate(-4 150 264)">&lt;/&gt;</text>
+</svg>
